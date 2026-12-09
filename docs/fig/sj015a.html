@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 徕民之算</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 策论体　SHANGJUNSHU</div>
+    <h1>徕民之算</h1>
+    <div class="sub">SJ015　卷五 徕民　策论体｜与其所欲，不行所恶</div>
+  </div>
+<div class="meta"><div><b>体</b><span>策论／经济</span></div><div><b>算</b><span>百里食五万</span></div><div><b>策</b><span>田宅复三世</span></div><div><b>喻</b><span>东郭敞</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>律</h2><span class="when">开篇</span></div>
+  <div class="scene">
+    <p>百里之地：山陵什一、薮泽什一、溪谷什一、都邑什一、恶田什二、良田什四，可食耕夫五万。</p>
+    <p>这是「先王制土分民之律」——一把可以量的尺。</p>
+    <div class="step">
+      <div><em>良田</em>什四</div>
+      <div><em>恶田</em>什二</div>
+      <div><em>山陵薮泽</em>各什一</div>
+      <div><em>都邑蹊道</em>什一</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>给出一把尺，才能量出后面的缺口。</div>
+  <div class="src"><b>史源</b>《商君书·徕民》开篇</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>缺</h2><span class="when">第二段</span></div>
+  <div class="scene">
+    <p>秦地五千里见方，可耕不到十分之二，田数不满百万——「此人不称土地」。</p>
+    <p>三晋正相反：土狭民众，无户籍无田宅者过半，住处卑湿者亦过半。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「此人不称土地。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个极精确的诊断：秦不是地少，是人少。</div>
+  <div class="src"><b>史源</b>《商君书·徕民》不称地段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>驳</h2><span class="when">中段</span></div>
+  <div class="scene">
+    <p>王吏说：秦强在「民苦而爵复重」，多爵久复是弃强就弱。</p>
+    <p>作者驳：苦民强兵是为攻敌；三晋四世不胜，秦能取地而不能夺民——所以要夺的是民。</p>
+  </div>
+  <div class="effect"><b>后果</b>把「为什么徕民」从道德问题改成算术问题。</div>
+  <div class="src"><b>史源</b>《商君书·徕民》重爵爱复段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>策</h2><span class="when">后段</span></div>
+  <div class="scene">
+    <p>来归者复之三世、不涉军事；陵阪丘隰十年不征；著于律，可造耕夫百万。</p>
+    <p>「必与其所欲而不使行其所恶」——给田宅，免战阵，山东之民无不西者。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「与其所欲而不使行其所恶。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>全篇的策，一句话：用民之所欲换民之所恶。</div>
+  <div class="src"><b>史源</b>《商君书·徕民》复三世段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>两成</h2><span class="when">末段</span></div>
+  <div class="scene">
+    <p>故秦事敌，新民作本：兵虽百宿于外，境内不失须臾之时。</p>
+    <p>斩首东进之胜，不如以草茅之地徕民——「损敌与战胜同实」，而秦得之以为粟。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「此反行两登之计也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把「不战而胜」写成了一道算式。</div>
+  <div class="src"><b>史源</b>《商君书·徕民》两成段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>喻</h2><span class="when">收束</span></div>
+  <div class="scene">
+    <p>东郭敞爱万金以「求封」，门徒求济不与，徒怒而走——「爱非其有以失其有」。</p>
+    <p>秦吝其复而失其民，与此何异？</p>
+  </div>
+  <div class="effect"><b>后果</b>全书对保守派最刻薄的一则笑话。</div>
+  <div class="src"><b>史源</b>《商君书·徕民》东郭敞段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 人地相称</div><div class="tl-track"><div class="tl-item"><em>先王</em><span>制土分民之律</span></div><div class="tl-item"><em>秦昭王</em><span>地五千里而人不称地</span></div><div class="tl-item"><em>策</em><span>复三世、十年不征</span></div><div class="tl-item"><em>统一后</em><span>无可徕之民，术自废</span></div></div></div>
+<div class="after"><b>余波</b><p>「徕民」是全书唯一不谈刑赏而谈税役的一篇，也是唯一承认「民恶战」的一篇。它的策极聪明，也极有限——需要一个饥饿的邻居。秦统一那天，这个邻居没有了。</p></div>
+<div class="howto"><b>读法</b><ol><li>百里食五万——这个算术怎么算的？</li><li>为什么给田宅比给爵位更有效？</li><li>「爱非其有以失其有」，说的是哪种人？</li><li>秦统一之后，徕民之策为什么失灵？</li></ol></div>
+  <div class="foot">本书按：此篇称「长平之胜」，非商鞅手笔；然为秦制最成熟之政策文本。　润泽说 道可道之商君书 · SJ015</div>
+</div>
+</body>
+</html>
