@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 六段兵律</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 兵论体　SHANGJUNSHU</div>
+    <h1>六段兵律</h1>
+    <div class="sub">SJ010　卷三 战法　兵论体｜全书最少「壮烈」的一篇兵论</div>
+  </div>
+<div class="meta"><div><b>体</b><span>兵论</span></div><div><b>本</b><span>政胜</span></div><div><b>律</b><span>程敌／庙算</span></div><div><b>限</b><span>逐北十里五里</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>本</h2><span class="when">第一段</span></div>
+  <div class="scene">
+    <p>凡战法必本于政胜：政胜则民不争私，以上为意。</p>
+    <p>于是「怯于邑斗，勇于寇战」——同一个人，在家里怯，在战场勇。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「凡战法必本于政胜。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>战不是兵的技艺，是政的延长；内斗与外出，是同一股力的两种投向。</div>
+  <div class="src"><b>史源</b>《商君书·战法》开篇</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>度</h2><span class="when">第二段</span></div>
+  <div class="scene">
+    <p>见敌已溃而溃不止，则免：放过不追。</p>
+    <p>兵法：大战胜，逐北不过十里；小战胜，不过五里。</p>
+  </div>
+  <div class="effect"><b>后果</b>胜后之节制——追击有限度，防孤军深入。</div>
+  <div class="src"><b>史源</b>《商君书·战法》逐北段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>程</h2><span class="when">第三段</span></div>
+  <div class="scene">
+    <p>兵起而程敌：政不若勿战，食不若勿久，敌众勿为客，敌尽不如则击之勿疑。</p>
+    <p>故曰：兵大律在谨；论敌察众，则胜负可先知。</p>
+    <div class="step">
+      <div><em>政</em>不若勿战</div>
+      <div><em>食</em>不若勿久</div>
+      <div><em>众</em>勿为客</div>
+      <div><em>尽不如</em>击之勿疑</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>四条判断，一条决断——先估量，再动手。</div>
+  <div class="src"><b>史源</b>《商君书·战法》程敌段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>心</h2><span class="when">第四段</span></div>
+  <div class="scene">
+    <p>胜而不骄者，术明也；败而不怨者，知所失也。</p>
+    <p>骄与怨，都是「不明」的病。</p>
+  </div>
+  <div class="effect"><b>后果</b>把胜负的情绪，也收进「术」的范围里。</div>
+  <div class="src"><b>史源</b>《商君书·战法》胜败段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>庙算</h2><span class="when">第五段</span></div>
+  <div class="scene">
+    <p>兵敌强弱，将贤则胜；政出庙算者，将贤亦胜，将不如亦胜。</p>
+    <p>政久持胜术者必强至王；民服听上，则国富兵胜。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「政出庙算者，将贤亦胜，将不如亦胜。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>制度胜于人才——制度能放大人才，不能替代人才。</div>
+  <div class="src"><b>史源</b>《商君书·战法》庙算段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>失</h2><span class="when">末段</span></div>
+  <div class="scene">
+    <p>其过失：无敌深入，背险越塞，民疲饥渴，而复遇疾。</p>
+    <p>故将使民者乘良马者，不可不齐也。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「将使民者乘良马者，不可不齐也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把「战」从壮烈拉回日常：不是勇，是「齐」。</div>
+  <div class="src"><b>史源</b>《商君书·战法》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 勇怯之间</div><div class="tl-track"><div class="tl-item"><em>变法初</em><span>禁私斗，民怯于邑斗</span></div><div class="tl-item"><em>前 340</em><span>河西之战，勇于寇战</span></div><div class="tl-item"><em>后世</em><span>爵禄失信，勇转为算</span></div><div class="tl-item"><em>末</em><span>力竭而溃</span></div></div></div>
+<div class="after"><b>余波</b><p>「战法」不写壮烈，只写限度、估量、节制。它把「勇」解释成「对的计算」：同一个民，在家里怯、在战场勇，不是他变了，是利害变了。计算一旦失效，勇即刻消失——秦卒之勇与爵禄之信，本是同一件事。</p></div>
+<div class="howto"><b>读法</b><ol><li>为什么「怯于邑斗」与「勇于寇战」必须同时做到？</li><li>追击为什么要设「十里」「五里」的限度？</li><li>「庙算胜于将贤」——制度能替代人才吗？</li><li>「驭民如驭良马」——「齐」得太紧会怎样？</li></ol></div>
+  <div class="foot">本书按：此篇最短，也最少「壮烈」——谈的全是限度、估量、节制。　润泽说 道可道之商君书 · SJ010</div>
+</div>
+</body>
+</html>
