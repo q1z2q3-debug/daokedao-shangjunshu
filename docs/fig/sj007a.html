@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 三世一道</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 史论体　SHANGJUNSHU</div>
+    <h1>三世一道</h1>
+    <div class="sub">SJ007　卷二 开塞　史论体｜上世中世下世，非退化，是换轨</div>
+  </div>
+<div class="meta"><div><b>体</b><span>史论／论说</span></div><div><b>图</b><span>三世</span></div><div><b>硬语</b><span>刑者义之本</span></div><div><b>术</b><span>藉刑以去刑</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>上世</h2><span class="when">第一世</span></div>
+  <div class="scene">
+    <p>民知其母不知其父，其道亲亲而爱私。亲亲则别，爱私则险。</p>
+    <p>民务胜而力征，争讼无正——贤者立中正，设无私，民乃说仁。</p>
+  </div>
+  <div class="effect"><b>后果</b>上世的病是「别」与「险」；上世的药是「中正」。药到病除，也到了尽头。</div>
+  <div class="src"><b>史源</b>《商君书·开塞》上世段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>中世</h2><span class="when">第二世</span></div>
+  <div class="scene">
+    <p>亲亲废，上贤立：贤者以相出为道，民多而无制，久而必乱。</p>
+    <p>于是圣人作为土地、货财、男女之分——分定则立禁、立官、立君。</p>
+    <div class="step">
+      <div><em>分</em>土地货财男女</div>
+      <div><em>禁</em>立制</div>
+      <div><em>官</em>司禁</div>
+      <div><em>君</em>统一</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>全书的政治起源论就在这一句：先有「分」，才有「禁」，才有「官」，才有「君」。</div>
+  <div class="src"><b>史源</b>《商君书·开塞》中世段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>下世</h2><span class="when">第三世</span></div>
+  <div class="scene">
+    <p>上贤废而贵贵立；贵贵者尊官。官既立，则一切归于一。</p>
+    <p>三世并非彼此相反：民道弊而所重易，世事变而行道异。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「此三者非事相反也，民道弊而所重易也，世事变而行道异也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是前代错了，是前代的办法用到了尽头——这是全书最冷静的一句史观。</div>
+  <div class="src"><b>史源</b>《商君书·开塞》三世总结</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>法</h2><span class="when">方法论</span></div>
+  <div class="scene">
+    <p>圣人不法古，不脩今：法古则后于时，脩今则塞于势。</p>
+    <p>两头都不许，只许「当时」；而变化之中有不变者，曰「绳」。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「圣人不法古，不脩今。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>比《更法》更进一步：不只不学古，也不学「今」——只学「势」。</div>
+  <div class="src"><b>史源</b>《商君书·开塞》「圣人不法古」段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>倒置</h2><span class="when">中后段</span></div>
+  <div class="scene">
+    <p>世俗所谓义，是立民所好、废其所恶；我所谓刑，是立民所恶、终得其好。</p>
+    <p>「刑者，义之本也；而世所谓义者，暴之道也。」——次序彻底倒转。</p>
+  </div>
+  <div class="effect"><b>后果</b>不是先有义再立刑，是刑立而后义生；世上便再无「不义之刑」可言。</div>
+  <div class="src"><b>史源</b>《商君书·开塞》义刑段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>术</h2><span class="when">末段</span></div>
+  <div class="scene">
+    <p>刑九赏一；刑用于将过，则大邪不生；赏施于告奸，则细过不失。</p>
+    <p>王者以赏禁，以刑劝；求过不求善，藉刑以去刑。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「藉刑以去刑。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>全书最高、也最易被误用的一句：用刑的最终目的是不用刑。</div>
+  <div class="src"><b>史源</b>《商君书·开塞》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 三世换轨</div><div class="tl-track"><div class="tl-item"><em>上世</em><span>亲亲爱私</span></div><div class="tl-item"><em>中世</em><span>上贤说仁</span></div><div class="tl-item"><em>下世</em><span>贵贵尊官</span></div><div class="tl-item"><em>秦</em><span>以力为绳，终亦以力尽</span></div></div></div>
+<div class="after"><b>余波</b><p>三世说的锋刃不在「变」，在「以何为绳」。商鞅答「绳」是准绳，而这条准绳在他手里最终只剩一条：力。以力为绳的世界，秩序随力的消长而消长——秦以力兴，亦以力尽。这是逻辑结论，不是道德判断。</p></div>
+<div class="howto"><b>读法</b><ol><li>三世各以什么立秩序？为什么每一世都会用到尽头？</li><li>「不法古，不脩今」——两头都不学，学什么？</li><li>「刑者，义之本也」——你同意吗？不同意的理由是什么？</li><li>「藉刑以去刑」需要什么前提？缺了前提会怎样？</li></ol></div>
+  <div class="foot">本书按：本篇是全书理论性最强的一篇——它给了秦制一套「历史哲学」。　润泽说 道可道之商君书 · SJ007</div>
+</div>
+</body>
+</html>

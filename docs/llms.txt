@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ001.md … SJ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-shangjunshu/book.html
-- 版本：v0.1.8；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.9；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -39,7 +39,8 @@
 - SJ003 卷一·农战— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ003.md
 - SJ004 卷一·去强— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ004.md
 
-### 卷二（2 章）
+### 卷二（3 章）
 
 - SJ005 卷二·说民— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ005.md
-- SJ006 算地·地数与民数— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ006.md
+- SJ006 卷二·算地— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ006.md
+- SJ007 开塞·世事变而行道异— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ007.md
