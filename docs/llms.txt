@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ001.md … SJ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-shangjunshu/book.html
-- 版本：v0.1.15；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.16；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -51,3 +51,7 @@
 - SJ009 卷三·错法— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ009.md
 - SJ010 卷三·战法— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ010.md
 - SJ011 卷三·立本— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ011.md
+
+### 卷四（1 章）
+
+- SJ012 兵守·四战之国— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ012.md
