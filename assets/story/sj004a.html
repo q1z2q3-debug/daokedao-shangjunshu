@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 断语成串</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 格言体　SHANGJUNSHU</div>
+    <h1>断语成串</h1>
+    <div class="sub">SJ004　卷一 去强　格言体｜全篇无首尾，句句自立</div>
+  </div>
+<div class="meta"><div><b>体</b><span>断语／格言</span></div><div><b>要</b><span>削平其恃</span></div><div><b>锋</b><span>毒输于内</span></div><div><b>反</b><span>强力亦国力</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>总则</h2><span class="when">开篇</span></div>
+  <div class="scene">
+    <p>第一句：以强去强者弱，以弱去强者强。</p>
+    <p>「强」在此不是褒词，是「难制」——凡能不必靠国法而自立者，皆强。</p>
+    <div class="dlg"><span class="who">文</span><span class="say">「以强去强者弱，以弱去强者强。」</span></div>
+    <div class="dlg"><span class="who">又</span><span class="say">「国为善，奸必多。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>去强，不是削敌，是削平国内一切「不待法而自立」者。</div>
+  <div class="src"><b>史源</b>《商君书·去强》开篇</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>财论</h2><span class="when">前段</span></div>
+  <div class="scene">
+    <p>国富而贫治，曰重富，重富者强；国贫而富治，曰重贫，重贫者弱。</p>
+    <p>富国须守俭法，贫国不可行奢政——同一句法，正反两面。</p>
+  </div>
+  <div class="effect"><b>后果</b>法家视「奢」为国力之漏；富不是目的，富能守俭才是力量。</div>
+  <div class="src"><b>史源</b>《商君书·去强》财论段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>官论</h2><span class="when">中段</span></div>
+  <div class="scene">
+    <p>农、商、官三者，国之常官；三官生虱官者六：岁、食、美、好、志、行。</p>
+    <p>六虱之依托，不在民，在一人——在君主的欲。</p>
+    <div class="step">
+      <div><em>岁</em>岁计浮费</div>
+      <div><em>食</em>食禄冗滥</div>
+      <div><em>美</em>宫室美饰</div>
+      <div><em>好</em>玩好之供</div>
+    </div>
+  </div>
+  <div class="effect"><b>后果</b>国之蠹不在民而在上；这是全书少见的「向上问责」。</div>
+  <div class="src"><b>史源</b>《商君书·去强》三官六虱段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>毒论</h2><span class="when">末段</span></div>
+  <div class="scene">
+    <p>国强而不战，毒输于内，礼乐虱官生，必削；国遂战，毒输于敌，必强。</p>
+    <p>余力无出口，必转内耗；这是力学判断，不是道德判断。</p>
+  </div>
+  <div class="effect"><b>后果</b>最精彩的洞见，也是最危险的洞见——它把战争当作社会压力的排泄口。</div>
+  <div class="src"><b>史源</b>《商君书·去强》毒论段</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>十者</h2><span class="when">篇末</span></div>
+  <div class="scene">
+    <p>礼、乐、《诗》、《书》、善、修、孝、悌、廉、辩——国有十者，上无使战，必削至亡。</p>
+    <p>与《农战》同调，而语气更绝：把「去人之所以为人」推到极处。</p>
+  </div>
+  <div class="effect"><b>后果</b>以战为唯一之验，则一切使人不肯战者，皆当去——包括羞耻与亲情。</div>
+  <div class="src"><b>史源</b>《商君书·去强》篇末</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 毒无所泄</div><div class="tl-track"><div class="tl-item"><em>前 359</em><span>变法，宗室非军功不得属籍</span></div><div class="tl-item"><em>前 340</em><span>河西大胜，强自战出</span></div><div class="tl-item"><em>前 221</em><span>天下既一，无敌可输</span></div><div class="tl-item"><em>前 209</em><span>戍卒叫，函谷举</span></div></div></div>
+<div class="after"><b>余波</b><p>「去强」削平了国内的每一个支点，只留下一个：国法与国家。「毒论」又把余力导向外面。两者合起来，是一台效率极高的机器，也是一台没有刹车的机器。天下既一，无敌可输，毒只能泄于内——徭役、宫室、刑戮，皆是它的形态。</p></div>
+<div class="howto"><b>读法</b><ol><li>「以强去强者弱」——两个「强」字，意思一样吗？</li><li>六虱之中，「志」与「行」指什么？为什么也算蠹？</li><li>「毒输于内」——找一个今天也成立的例子。</li><li>若你是秦二世，天下已无敌人，你把这股「毒」往哪里放？</li></ol></div>
+  <div class="foot">本书按：本篇格言体，宜一句一句咬，不宜求首尾一贯。　润泽说 道可道之商君书 · SJ004</div>
+</div>
+</body>
+</html>
