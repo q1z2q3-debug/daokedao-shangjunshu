@@ -1,12 +1,12 @@
 {
  "book": "润泽说 道可道之商君书",
- "version": "0.1.12",
+ "version": "0.1.13",
  "count": 10,
  "total": 24,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/FULL.md",
- "full_bytes": 128577,
+ "full_bytes": 128571,
  "section_total": 140,
  "sections": [
   "章旨",
@@ -1017,7 +1017,7 @@
    "pian": "卷三",
    "pian_no": 3,
    "zhang_no": 1,
-   "title": "战法·政出庙算",
+   "title": "卷三·战法",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ010.md",
@@ -1032,91 +1032,91 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 119817,
-   "full_end": 128577,
+   "full_end": 128571,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 119850,
-     "end": 120650
+     "start": 119844,
+     "end": 120644
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 120650,
-     "end": 121610
+     "start": 120644,
+     "end": 121604
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 121610,
-     "end": 122541
+     "start": 121604,
+     "end": 122535
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 122541,
-     "end": 122978
+     "start": 122535,
+     "end": 122972
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 122978,
-     "end": 124175
+     "start": 122972,
+     "end": 124169
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 124175,
-     "end": 124757
+     "start": 124169,
+     "end": 124751
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 124757,
-     "end": 125767
+     "start": 124751,
+     "end": 125761
     },
     {
      "no": "八",
      "title": "商学之辨",
-     "start": 125767,
-     "end": 126239
+     "start": 125761,
+     "end": 126233
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 126239,
-     "end": 126591
+     "start": 126233,
+     "end": 126585
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 126591,
-     "end": 127134
+     "start": 126585,
+     "end": 127128
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 127134,
-     "end": 127459
+     "start": 127128,
+     "end": 127453
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 127459,
-     "end": 127830
+     "start": 127453,
+     "end": 127824
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 127830,
-     "end": 128065
+     "start": 127824,
+     "end": 128059
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 128065,
-     "end": 128577
+     "start": 128059,
+     "end": 128571
     }
    ]
   }
