@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之商君书",
- "version": "0.1.25",
- "count": 20,
+ "version": "0.1.26",
+ "count": 21,
  "total": 24,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/FULL.md",
- "full_bytes": 269794,
- "section_total": 280,
+ "full_bytes": 281427,
+ "section_total": 294,
  "sections": [
   "章旨",
   "原文",
@@ -29,7 +29,7 @@
   "卷二": 3,
   "卷三": 4,
   "卷四": 3,
-  "卷五": 6
+  "卷五": 7
  },
  "chapters": [
   {
@@ -2109,7 +2109,7 @@
    "pian": "卷五",
    "pian_no": 5,
    "zhang_no": 1,
-   "title": "外内·重农重战",
+   "title": "卷五·外内",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ022.md",
@@ -2124,91 +2124,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 259673,
-   "full_end": 269794,
+   "full_end": 269788,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 259706,
-     "end": 261038
+     "start": 259700,
+     "end": 261032
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 261038,
-     "end": 262630
+     "start": 261032,
+     "end": 262624
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 262630,
-     "end": 263705
+     "start": 262624,
+     "end": 263699
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 263705,
-     "end": 264126
+     "start": 263699,
+     "end": 264120
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 264126,
-     "end": 265803
+     "start": 264120,
+     "end": 265797
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 265803,
-     "end": 266233
+     "start": 265797,
+     "end": 266227
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 266233,
-     "end": 267327
+     "start": 266227,
+     "end": 267321
     },
     {
      "no": "八",
      "title": "商学之辨",
-     "start": 267327,
-     "end": 267803
+     "start": 267321,
+     "end": 267797
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 267803,
-     "end": 268100
+     "start": 267797,
+     "end": 268094
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 268100,
-     "end": 268379
+     "start": 268094,
+     "end": 268373
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 268379,
-     "end": 268688
+     "start": 268373,
+     "end": 268682
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 268688,
-     "end": 269035
+     "start": 268682,
+     "end": 269029
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 269035,
-     "end": 269288
+     "start": 269029,
+     "end": 269282
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 269288,
-     "end": 269794
+     "start": 269282,
+     "end": 269788
+    }
+   ]
+  },
+  {
+   "id": "SJ023",
+   "slug": "sj023",
+   "pian": "卷五",
+   "pian_no": 5,
+   "zhang_no": 1,
+   "title": "君臣·法分明",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ023.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ023.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-shangjunshu/ch/sj023.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/docs/ch/sj023.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-shangjunshu/fig/sj023a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/docs/fig/sj023a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-shangjunshu/assets/fig/sj023b-shang-suo-yu.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/assets/fig/sj023b-shang-suo-yu.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 269788,
+   "full_end": 281427,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 269818,
+     "end": 271212
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 271212,
+     "end": 273122
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 273122,
+     "end": 274529
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 274529,
+     "end": 274986
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 274986,
+     "end": 276937
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 276937,
+     "end": 277401
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 277401,
+     "end": 278575
+    },
+    {
+     "no": "八",
+     "title": "商学之辨",
+     "start": 278575,
+     "end": 279090
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 279090,
+     "end": 279319
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 279319,
+     "end": 279875
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 279875,
+     "end": 280187
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 280187,
+     "end": 280659
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 280659,
+     "end": 280891
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 280891,
+     "end": 281427
     }
    ]
   }
