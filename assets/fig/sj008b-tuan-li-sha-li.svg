@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">壹言：能抟能杀</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">聚得起，也放得出去——力要能收，也要能散</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">四不可</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">制度至事本</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">开塞</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">开公利塞私门</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">齐二</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">抟杀相齐</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">一归于一</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">一　四不可：制度时、治法明、国务壹、事本抟。</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">二　开塞：上开公利而塞私门，以致民力。</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">三　二力：抟力以富国强兵，杀力以事敌劝民。</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">四　因世：不法古，不修今，度俗而为之法。</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">一锋　齐二者</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">抟而不用必乱，杀而不抟必亡</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">聚散须同步</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">一反　内压</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">天下既一，无处杀力</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">聚即成压，秦以之溃</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">治国贵民壹：民壹则朴，朴则农，农则勤，勤则富。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">能抟能杀，齐二者</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">卷三 · SJ008　壹言第八</text>
+</svg>
