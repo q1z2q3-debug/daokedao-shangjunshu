@@ -117,7 +117,7 @@ def main():
         desc = "《商君书》%s：经文、今译、字义句读、注家、分寸、义理与时代之问，一页一章。" % title
         doc = (head(page, desc).replace("__TITLE__", "润泽说 道可道之商君书 · %s" % title)
                + '<body>\n<div class="bar"><div><a href="../index.html">← 目录</a></div>'
-                 '<div><span class="bname">润 泽 说 · 道 可 道 之 孙 子 兵 法　</span>%s</div></div>\n' % ch["id"]
+                 '<div><span class="bname">润 泽 说 · 道 可 道 之 商 君 书　</span>%s</div></div>\n' % ch["id"]
                + '<div class="wrap">\n' + raw + '\n'
                + '<div class="foot"><div>润泽说 道可道之商君书　v%s　（%s）</div>'
                  '<div><a href="../book.html">卷首</a><a href="../index.html">目录</a>'
