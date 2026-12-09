@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ001.md … SJ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-shangjunshu/book.html
-- 版本：v0.1.20；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.21；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -58,6 +58,7 @@
 - SJ013 卷四·靳令— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ013.md
 - SJ014 卷四·修权— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ014.md
 
-### 卷五（1 章）
+### 卷五（2 章）
 
-- SJ015 徕民·地广民寡— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ015.md
+- SJ015 卷五·徕民— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ015.md
+- SJ017 赏刑·壹赏壹刑壹教— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ017.md
