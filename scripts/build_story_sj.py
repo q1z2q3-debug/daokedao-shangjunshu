@@ -1,0 +1,183 @@
+# -*- coding: utf-8 -*-
+"""故事图 v2 生成器：导读四格 + 分幕（场景/对白/后果/史源）+ 一线 + 余波 + 读法。
+用法：python3 scripts/build_story_sj.py            # 生成 DATA 里全部
+      python3 scripts/build_story_sj.py sj012a     # 只生成一张
+"""
+import os, sys, html
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+CSS = """html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}"""
+
+DOC = """<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · %(title)s</title>
+<style>
+%(css)s
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · %(kind)s　SHANGJUNSHU</div>
+    <h1>%(title)s</h1>
+    <div class="sub">%(sub)s</div>
+  </div>
+%(meta)s
+%(acts)s
+%(tl)s
+<div class="after"><b>余波</b><p>%(after)s</p></div>
+<div class="howto"><b>读法</b><ol>%(howto)s</ol></div>
+  <div class="foot">%(foot)s</div>
+</div>
+</body>
+</html>
+"""
+
+
+def story(cid, title, sub, meta, acts, tl, after, howto, foot, kind="故事图", tlhead="一线 · 本年前后"):
+    m = "".join('<div><b>%s</b><span>%s</span></div>' % (k, v) for k, v in meta)
+    a_html = []
+    for i, a in enumerate(acts, 1):
+        cls = "act has-dlg" if a.get("dlg") else "act"
+        parts = ['<div class="%s">' % cls,
+                 '  <div class="act-hd"><span class="no">%02d</span><h2>%s</h2><span class="when">%s</span></div>'
+                 % (i, a["h"], a.get("when", ""))]
+        parts.append('  <div class="scene">')
+        for p in a.get("ps", []):
+            parts.append("    <p>%s</p>" % p)
+        if a.get("steps"):
+            parts.append('    <div class="step">')
+            for k, v in a["steps"]:
+                parts.append('      <div><em>%s</em>%s</div>' % (k, v))
+            parts.append('    </div>')
+        for who, say in a.get("dlg", []):
+            parts.append('    <div class="dlg"><span class="who">%s</span><span class="say">「%s」</span></div>' % (who, say))
+        parts.append("  </div>")
+        if a.get("effect"):
+            parts.append('  <div class="effect"><b>后果</b>%s</div>' % a["effect"])
+        if a.get("src"):
+            parts.append('  <div class="src"><b>史源</b>%s</div>' % a["src"])
+        parts.append("</div>")
+        a_html.append("\n".join(parts))
+
+    t = "".join('<div class="tl-item"><em>%s</em><span>%s</span></div>' % (k, v) for k, v in tl)
+    tl_html = ('<div class="tl"><div class="tl-h">%s</div><div class="tl-track">%s</div></div>' % (tlhead, t)) if tl else ""
+    h = "".join("<li>%s</li>" % x for x in howto)
+
+    doc = DOC % dict(kind=kind, title=title, css=CSS, sub=sub, meta='<div class="meta">%s</div>' % m,
+                     acts="\n".join(a_html), tl=tl_html, after=after, howto=h, foot=foot)
+    open(os.path.join(ROOT, "assets/story/%s.html" % cid), "w", encoding="utf-8").write(doc)
+    return len(doc)
+
+
+DATA = {}
+
+
+DATA["sj001a"] = dict(
+    title="更法廷议",
+    sub="SJ001　卷一 更法垦令　述事体｜事见《史记·商君列传》《新序·善谋》，本篇为秦廷实录",
+    meta=[("时", "秦孝公初年（前 361 后）"), ("地", "秦之朝堂"), ("人", "孝公、公孙鞅、甘龙、杜挚"), ("体", "四问四答")],
+    acts=[
+        dict(h="平画", when="议国大计", ps=[
+            "孝公新即位。秦僻在雍州，不与中国诸侯之会盟，诸侯卑秦。孝公下令国中求贤，卫鞅自魏入秦，因景监求见，说以强国之术。",
+            "这一日不议事，议「法」。孝公把三个人叫到跟前：虑世事之变，讨正法之本，求使民之道。",
+        ], dlg=[("孝公", "代立不忘社稷，君之道也；错法务明主长，臣之行也。今吾欲变法以治，更礼以教百姓，恐天下之议我也。")],
+           effect="问题一出口，就把「变不变」摆成了「敢不敢担议论」。",
+           src="《商君书·更法》；《史记·商君列传》"),
+        dict(h="商鞅立论", when="第一次对", ps=[
+            "商鞅不劝他「别怕议论」，而是把「议论」从决策里划出去：疑行无成，疑事无功。",
+            "他说了三层：行高于人者必见非于世；虑独于人者必见毁于民；民可与乐成，不可与虑始。末了引郭偃之法一句，把「不谋于众」变成古有之训。",
+        ], dlg=[("公孙鞅", "法者，所以爱民也；礼者，所以便事也。是以圣人苟可以强国，不法其故；苟可以利民，不循其礼。")],
+           effect="孝公应声曰「善」——第一次表态，尚未定案。",
+           src="《商君书·更法》"),
+        dict(h="甘龙之守", when="第二次对", ps=[
+            "甘龙不驳「利民」，他驳「变」本身：圣人不易民而教，知者不变法而治。",
+            "他的道理是「吏习而民安」——守成之论的核，不在古，在「不乱」。",
+        ], dlg=[("甘龙", "今若变法，不循秦国之故，更礼以教民，臣恐天下之议君，愿孰察之。")],
+           effect="把「议论」从君王的顾虑，抬成「臣恐」的忠告。",
+           src="《商君书·更法》"),
+        dict(h="商鞅再破", when="第三次对", ps=[
+            "商鞅先给对手定位：你所说的是「世俗之言」；常人安于故习，学者溺于所闻。这两种人可以居官守法，不可以论法外之意。",
+            "再举史：三代不同礼而王，五霸不同法而霸。于是推出分层——知者作法，愚者制焉；贤者更礼，不肖者拘焉。",
+        ], dlg=[("公孙鞅", "拘礼之人不足与言事，制法之人不足与论变。君无疑矣。")],
+           effect="对手被移出「议法」的资格，而不是被说服。",
+           src="《商君书·更法》"),
+        dict(h="杜挚之折", when="第四次对", ps=[
+            "杜挚换了算法：不谈古今，谈成本。利不百，不变法；功不十，不易器。",
+            "再补一句最稳的：法古无过，循礼无邪。这不是保守，这是把风险归零的说法。",
+        ], dlg=[("杜挚", "臣闻法古无过，循礼无邪。君其图之。")],
+           effect="守成论在此处最有力：不是不该变，是「变了未必更好」。",
+           src="《商君书·更法》"),
+        dict(h="以时破古", when="第五次对", ps=[
+            "商鞅不问「古好不好」，只问「哪个古」：前世不同教，何古之法？帝王不相复，何礼之循？",
+            "列伏羲神农、黄帝尧舜、文武三代，各当时而立法，因事而制礼。古既各不相同，「法古」便无从说起。",
+        ], dlg=[("公孙鞅", "治世不一道，便国不法古。故汤武不循古而王，夏殷不易礼而亡。反古者不可非，而循礼者不足多。")],
+           effect="守成论的支点被抽掉：它要法的「古」，本就不存在一个统一的古。",
+           src="《商君书·更法》"),
+    ],
+    tl=[("前 361", "孝公即位，下令求贤"), ("前 359", "卫鞅入秦，说以强国之术"), ("是日", "四问四答，议定"), ("其后", "出垦草令，变法始")],
+    tlhead="一线 · 议前议后",
+    after="议毕，孝公不说「你们谁对」，只说一句「拘世以议，寡人不之疑矣」，随即出垦草令。道理说到这一步，剩下的是动作：法一出门，议论就不再是议论，而是「犯法」与「守法」。此篇因此成为全书的分水岭——前面是「说」，后面全是「做」。",
+    howto=["先看四个人各在争什么：一个争「名」，一个争「断」，两个争「稳」。",
+           "再看商鞅两次「换问题」：第一次把「天下议我」换成「疑与不疑」，第二次把「古可法否」换成「哪个古」。",
+           "最后看孝公那句「不之疑矣」：它不是被说服，是自己下了决心——决策与论证，本是两件事。",
+           "读毕自问：若我在场，我会站在哪一边？站的理由，是道理，还是安稳？"],
+    foot="本书按：此篇无「术」，只有「议」与「断」；法家之初相，最直。　润泽说 道可道之商君书 · SJ001",
+    kind="故事图",
+)
+
+if __name__ == "__main__":
+    only = sys.argv[1:] or list(DATA)
+    for k in only:
+        n = story(k, **DATA[k])
+        print("%s  %d bytes" % (k, n))
