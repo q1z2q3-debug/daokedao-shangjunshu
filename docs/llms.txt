@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ001.md … SJ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-shangjunshu/book.html
-- 版本：v0.1.27；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.28；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -58,7 +58,7 @@
 - SJ013 卷四·靳令— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ013.md
 - SJ014 卷四·修权— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ014.md
 
-### 卷五（8 章）
+### 卷五（9 章）
 
 - SJ015 卷五·徕民— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ015.md
 - SJ017 卷五·赏刑— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ017.md
@@ -67,4 +67,5 @@
 - SJ020 卷五·弱民— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ020.md
 - SJ022 卷五·外内— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ022.md
 - SJ023 卷五·君臣— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ023.md
-- SJ024 禁使·势数— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ024.md
+- SJ024 卷五·禁使— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ024.md
+- SJ025 慎法·法任而国治— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-shangjunshu/main/book/ascii/SJ025.md
